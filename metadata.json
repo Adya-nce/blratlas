@@ -1,0 +1,6 @@
+{
+  "name": "BlrAtlas — Bengaluru Startup Explorer",
+  "description": "Discover startups across Bengaluru's tech hubs with real-time location tracking, Google Places insights, turn-by-turn routes, and open hiring or collaboration opportunities.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
